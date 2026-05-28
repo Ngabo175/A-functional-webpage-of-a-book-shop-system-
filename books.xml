@@ -1,0 +1,22 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<books>
+    <book>
+        <title>PHP Basics</title>
+        <author>John Smith</author>
+        <price>29.99</price>
+    </book>
+
+    <book>
+        <title>Learning XML</title>
+        <author>Sarah Johnson</author>
+        <price>24.50</price>
+    </book>
+
+    <book>
+        <title>Web Development Guide</title>
+        <author>Michael Brown</author>
+        <price>39.95</price>
+    </book>
+</books>
